@@ -5,4 +5,4 @@ By default, Modu commands are prefixed by a semicolon (`;`).  To run a command, 
 
 [Click here to see what commands you can use](Commands)
 
-[Click here to see more info for each command](Modules)
+[Click here to see more info for each command](Help)
